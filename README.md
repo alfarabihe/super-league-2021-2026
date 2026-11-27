@@ -9,7 +9,7 @@ Pipeline *scraping* dan dataset klasemen akhir lima musim Super League (Liga 1) 
 [![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org)
 [![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org)
-[![Data: FotMob](https://img.shields.io/badge/Data-FotMob-1A1A1A)](https://www.fotmob.com/leagues/8983/overview/super-league)
+[![Sumber Data](https://img.shields.io/badge/Sumber_Data-FotMob-blue)](https://www.fotmob.com/leagues/8983/overview/super-league)
 [![X](https://img.shields.io/badge/X-Share-black?logo=x)](https://twitter.com/intent/tweet?text=Klasemen%20Super%20League%20Indonesia%202021%2F22%20-%202025%2F26&url=https://github.com/alfarabihe/super-league-2021-2026&hashtags=SuperLeague,Liga1,DataScience)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Share-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Falfarabihe%2Fsuper-league-2021-2026)
 
